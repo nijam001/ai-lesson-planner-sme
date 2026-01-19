@@ -1,0 +1,7 @@
+node_modules
+.git
+.env
+backend/node_modules
+frontend/client/node_modules
+backend/.env
+**/.env

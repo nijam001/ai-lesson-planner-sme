@@ -67,7 +67,7 @@ backend/config/serviceAccountKey.json
 
 # nijam
 /nijam_doc
-# /assignment_doc
+/assignment_doc
 
 
 /backend/scripts
